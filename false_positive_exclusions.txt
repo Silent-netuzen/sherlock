@@ -2,8 +2,8 @@ Airliners
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Chatujme.cz
-CyberDefenders
 Freelance.habr
 GaiaOnline
 GeeksforGeeks
@@ -17,8 +17,10 @@ Linktree
 LushStories
 Mydramalist
 Open Collective
+OurDJTalk
 PCGamer
 PepperIT
+Pychess
 Rarible
 Reddit
 ReverbNation
@@ -28,7 +30,6 @@ Scribd
 SlideShare
 Splice
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
