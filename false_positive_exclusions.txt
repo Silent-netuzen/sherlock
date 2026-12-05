@@ -1,11 +1,11 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Audiojungle
 Chatujme.cz
-CyberDefenders
-Freelance.habr
 GaiaOnline
 GeeksforGeeks
 HackerEarth
@@ -26,7 +26,6 @@ Roblox
 RocketTube
 Scribd
 SlideShare
-Splice
 Spotify
 Trakt
 TryHackMe
@@ -46,3 +45,4 @@ opennet
 phpRU
 social.tchncs.de
 threads
+xHamster
