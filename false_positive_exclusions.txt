@@ -1,15 +1,13 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Audiojungle
-Blogger
 Chatujme.cz
 Freelance.habr
 GaiaOnline
 GeeksforGeeks
+Gravatar
 HackerEarth
 Hashnode
 Hubski
@@ -29,10 +27,8 @@ RocketTube
 Scribd
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
-Venmo
 Vero
 Wikipedia
 YandexMusic
