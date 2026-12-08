@@ -1,24 +1,25 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
 Chatujme.cz
+CyberDefenders
 Freelance.habr
 GaiaOnline
 GeeksforGeeks
-Gravatar
 HackerEarth
 Hashnode
 Hubski
 LessWrong
 LinkedIn
 Linktree
-LushStories
 Mydramalist
 Open Collective
 PCGamer
 PepperIT
+Pychess
 Rarible
 Reddit
 ReverbNation
@@ -27,10 +28,10 @@ RocketTube
 Scribd
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
-Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
@@ -40,7 +41,8 @@ igromania
 interpals
 kaskus
 mercadolivre
+nnRU
 opennet
-phpRU
 social.tchncs.de
 threads
+xHamster
