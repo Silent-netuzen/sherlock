@@ -4,22 +4,24 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Championat
 Chatujme.cz
-CyberDefenders
 Freelance.habr
 GaiaOnline
 GeeksforGeeks
 HackerEarth
 Hashnode
+Houzz
 Hubski
 LessWrong
 LinkedIn
 Linktree
+LushStories
 Mydramalist
 Open Collective
 PCGamer
 PepperIT
-Pychess
+Pornhub
 Rarible
 Reddit
 ReverbNation
@@ -32,6 +34,7 @@ Trakt
 TryHackMe
 Velomania
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
@@ -43,6 +46,7 @@ kaskus
 mercadolivre
 nnRU
 opennet
+phpRU
 social.tchncs.de
 threads
 xHamster
