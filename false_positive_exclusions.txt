@@ -4,15 +4,18 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Audiojungle
 Championat
 Chatujme.cz
+CyberDefenders
+F3.cool
 Freelance.habr
 GaiaOnline
 GeeksforGeeks
 HackerEarth
 Hashnode
-Houzz
 Hubski
+Itch.io
 LessWrong
 LinkedIn
 Linktree
@@ -21,7 +24,6 @@ Mydramalist
 Open Collective
 PCGamer
 PepperIT
-Pornhub
 Rarible
 Reddit
 ReverbNation
@@ -44,9 +46,7 @@ igromania
 interpals
 kaskus
 mercadolivre
-nnRU
 opennet
 phpRU
 social.tchncs.de
 threads
-xHamster
