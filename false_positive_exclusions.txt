@@ -3,13 +3,13 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Audiojungle
 Championat
 Chatujme.cz
+Coders Rank
+CyberDefenders
 Freelance.habr
 GaiaOnline
 GeeksforGeeks
-GitHub
 HackerEarth
 Hashnode
 Hubski
@@ -19,7 +19,6 @@ LushStories
 Memrise
 Mydramalist
 Open Collective
-Outgress
 PCGamer
 PepperIT
 Rarible
@@ -30,6 +29,7 @@ RocketTube
 Scribd
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
