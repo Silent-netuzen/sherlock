@@ -1,3 +1,4 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
@@ -5,8 +6,6 @@ Apple Discussions
 Archive.org
 Championat
 Chatujme.cz
-Coders Rank
-CyberDefenders
 Freelance.habr
 GaiaOnline
 GeeksforGeeks
@@ -29,7 +28,6 @@ RocketTube
 Scribd
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
@@ -47,3 +45,4 @@ opennet
 phpRU
 social.tchncs.de
 threads
+xHamster
