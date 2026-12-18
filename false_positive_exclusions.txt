@@ -1,14 +1,15 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
 Freelance.habr
 GaiaOnline
 GeeksforGeeks
+Gravatar
 HackerEarth
 Hashnode
 Hubski
@@ -28,6 +29,7 @@ RocketTube
 Scribd
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -45,3 +47,4 @@ opennet
 phpRU
 social.tchncs.de
 threads
+xHamster
