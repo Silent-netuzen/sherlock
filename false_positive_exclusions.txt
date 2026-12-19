@@ -1,4 +1,3 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
@@ -9,10 +8,11 @@ Chatujme.cz
 Freelance.habr
 GaiaOnline
 GeeksforGeeks
-Gravatar
 HackerEarth
 Hashnode
 Hubski
+Kongregate
+LessWrong
 LinkedIn
 Linktree
 LushStories
@@ -47,4 +47,3 @@ opennet
 phpRU
 social.tchncs.de
 threads
-xHamster
