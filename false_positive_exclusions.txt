@@ -1,19 +1,15 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
 Freelance.habr
 GaiaOnline
-GeeksforGeeks
 HackerEarth
 Hashnode
 Hubski
-Image Fap
 Kongregate
 LessWrong
 LinkedIn
@@ -34,9 +30,9 @@ SlideShare
 Spotify
 Trakt
 TryHackMe
+Velog
 Velomania
 Vero
-Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
