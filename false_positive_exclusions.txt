@@ -4,8 +4,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
-Championat
 Chatujme.cz
 CyberDefenders
 Freelance.habr
@@ -13,6 +11,7 @@ GaiaOnline
 GeeksforGeeks
 HackerEarth
 Hashnode
+Houzz
 Hubski
 Kongregate
 LessWrong
@@ -22,8 +21,10 @@ LushStories
 Memrise
 Mydramalist
 Open Collective
+OurDJTalk
 PCGamer
 PepperIT
+Pornhub
 Rarible
 Reddit
 ReverbNation
