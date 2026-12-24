@@ -3,15 +3,16 @@ Airliners
 AniWorld
 Apple Developer
 Apple Discussions
+Archive of Our Own
 Archive.org
+Carbonmade
+Championat
 Chatujme.cz
-CyberDefenders
 Freelance.habr
 GaiaOnline
 GeeksforGeeks
 HackerEarth
 Hashnode
-Houzz
 Hubski
 Kongregate
 LessWrong
@@ -21,10 +22,8 @@ LushStories
 Memrise
 Mydramalist
 Open Collective
-OurDJTalk
 PCGamer
 PepperIT
-Pornhub
 Rarible
 Reddit
 ReverbNation
@@ -33,11 +32,9 @@ RocketTube
 Scribd
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
-Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
@@ -51,4 +48,3 @@ opennet
 phpRU
 social.tchncs.de
 threads
-xHamster
