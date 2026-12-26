@@ -3,13 +3,12 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Championat
 Chatujme.cz
 Freelance.habr
 GaiaOnline
-GeeksforGeeks
 HackerEarth
-HackerRank
 Hashnode
 Hubski
 Kongregate
@@ -45,5 +44,6 @@ interpals
 kaskus
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
 threads
