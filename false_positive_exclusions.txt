@@ -8,6 +8,7 @@ Championat
 Chatujme.cz
 Freelance.habr
 GaiaOnline
+GeeksforGeeks
 HackerEarth
 Hashnode
 Hubski
@@ -44,6 +45,5 @@ interpals
 kaskus
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
 threads
