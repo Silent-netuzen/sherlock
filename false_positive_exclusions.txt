@@ -1,11 +1,12 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
+CyberDefenders
 Freelance.habr
 GaiaOnline
 GeeksforGeeks
@@ -44,6 +45,7 @@ igromania
 interpals
 kaskus
 mercadolivre
+nnRU
 opennet
 social.tchncs.de
 threads
