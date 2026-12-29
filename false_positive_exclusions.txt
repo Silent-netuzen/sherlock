@@ -1,4 +1,3 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
@@ -6,13 +5,16 @@ Apple Discussions
 Archive.org
 Championat
 Chatujme.cz
+Codecademy
 CyberDefenders
 Freelance.habr
 GaiaOnline
 GeeksforGeeks
 HackerEarth
 Hashnode
+Houzz
 Hubski
+Itch.io
 Kongregate
 LessWrong
 LinkedIn
@@ -21,6 +23,7 @@ LushStories
 Memrise
 Mydramalist
 Open Collective
+OurDJTalk
 PCGamer
 PepperIT
 Rarible
