@@ -1,9 +1,9 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
 Codecademy
@@ -50,3 +50,4 @@ opennet
 phpRU
 social.tchncs.de
 threads
+xHamster
