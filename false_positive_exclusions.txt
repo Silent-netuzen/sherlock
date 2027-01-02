@@ -4,15 +4,15 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Championat
 Chatujme.cz
-Codecademy
+CyberDefenders
 DMOJ
 Freelance.habr
 GaiaOnline
 GeeksforGeeks
 HackerEarth
 Hashnode
+Houzz
 Hubski
 Kongregate
 LessWrong
@@ -22,8 +22,10 @@ LushStories
 Memrise
 Mydramalist
 Open Collective
+OurDJTalk
 PCGamer
 PepperIT
+Pornhub
 Rarible
 Reddit
 ReverbNation
@@ -42,12 +44,9 @@ authorSTREAM
 dailykos
 fixya
 hunting
-igromania
 interpals
 kaskus
 mercadolivre
-opennet
-phpRU
 social.tchncs.de
 threads
 xHamster
